@@ -1,0 +1,6 @@
+# Archivos generados por .NET
+bin/
+obj/
+
+# Archivos de Visual Studio
+.vs/Proyecto-Megaten-IIC2113-NET8/Shin-Megami-Tensei-View/GuiLib/Shin-Megami-Tensei-GUI.dll
